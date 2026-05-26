@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filtersave",
+        "uuid": 3782212,
+        "checksum": "bnzkya"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
